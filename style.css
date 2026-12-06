@@ -1,0 +1,102 @@
+body {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  background-color: linen;
+  color: #3a2415;
+  margin: 0;
+}
+
+#site-header {
+  background-color: rgb(96, 54, 28);
+  color: #f1e6d0;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-bottom: 6px solid #b08d57;
+}
+
+#site-header p {
+  margin: 0;
+  color: #e6d3a8;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin: 0 0 0.5rem 0;
+  color: #f1e6d0;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h2 {
+  text-align: right;
+  color: #4a2a16;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #b08d57;
+  text-underline-offset: 6px;
+}
+
+.book-card {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 30%;
+  border: 3px dashed #b08d57;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+  background-color: #fbf6ea;
+}
+
+.book-card h3 {
+  margin-top: 0;
+  color: #4a2a16;
+}
+
+.book-card b {
+  color: hsl(14, 62%, 38%);
+}
+
+ul {
+  list-style-type: square;
+  color: #4a2a16;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+.fa-solid {
+  color: #b08d57;
+  margin-right: 6px;
+}
+
+.btn {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  padding: 0.6em 1.4em;
+  border: 2px solid #4a2a16;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #4a2a16;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #4a2a16;
+  color: #f1e6d0;
+}
+
+footer {
+  background-color: rgb(96, 54, 28);
+  color: #e6d3a8;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 2rem;
+}
