@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PageNest | Sample Bookstore Page</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <h1>PageNest</h1>
+    <p>Your imaginary corner for good books.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About the Store</h2>
+      <p>
+        <strong>Free delivery on your 1<sup>st</sup> order</strong>.
+        A good book is <em>always</em> a good friend.
+        <i>Pustak hi sachcha mitra hai</i>.
+        <em><strong>This is a practice page and does not sell real books</strong></em>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Featured Books</h2>
+
+      <div class="book-card">
+        <h3><i class="fa-solid fa-book"></i> The Little Coder</h3>
+        <p>A friendly first step into code for curious beginners. <b>₹ 199</b></p>
+      </div>
+
+      <div class="book-card">
+        <h3><i class="fa-solid fa-book"></i> Chemistry Made Easy</h3>
+        <p>Simple notes from atoms to H<sub>2</sub>SO<sub>4</sub>. <b>₹ 249</b></p>
+      </div>
+
+      <div class="book-card">
+        <h3 style="color: hsl(14, 62%, 30%); letter-spacing: 2px;"><i class="fa-solid fa-book"></i> Maths Magic</h3>
+        <p>Fun tricks that explain x<sup>3</sup> + y<sup>3</sup> step by step. <b>₹ 179</b></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+        <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-location-dot"></i> Shop No. 0</li>
+      </ul>
+
+      <button class="btn">Browse Books</button>
+      <button class="btn">View Offers</button>
+    </section>
+  </main>
+
+  <footer>
+    &copy; PageNest — practice page by Abhijit Kumar
+  </footer>
+
+</body>
+</html>
+<!--
+  The inline style on the Maths Magic h3 wins over style.css because inline styles have higher specificity than any selector in an external stylesheet.
+  My live padding change in the Styles panel disappeared on refresh because Inspector edits only change the page in the browser's memory, not the saved style.css file.
+-->
